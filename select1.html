@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleccione una opcion</title>
+</head>
+<body>
+    <h2>Menu de opciones</h2>
+        <form method="post" action="procesar_opciones.php">
+            <label for="option"> Seleccione una acción de usuario:</label>
+            <select name="option" id="option" required>
+                <option value="">---SELECCIONE ---</option>
+                <option value="1">Ver el perfil del usuario</option>
+                <option value="2">Editar perfil</option>
+                <option value="3">Cambiar contraseña</option>
+                <option value="4">Cerrar sesión</option>
+            </select>
+            <br><br>
+            <input type="submit"value="Enviar">
+        </form>
+</body>
+</html>
